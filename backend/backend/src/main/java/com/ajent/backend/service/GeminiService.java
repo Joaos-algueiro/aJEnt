@@ -14,7 +14,6 @@ public class GeminiService {
     private final GeminiProperties props;
 
     public String askGemini(String prompt) {
-        System.out.println(">>> CHAVE LIDA: [" + props.getKey() + "]");
         GenerateContentResponse response =
                 client.models.generateContent(
                         props.getModel(),

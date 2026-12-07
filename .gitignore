@@ -1,0 +1,9 @@
+# segredos do Google e tokens: nunca subir, o repositorio e publico
+.env
+tokens/
+client_secret*.json
+credentials*.json
+
+# backups locais
+*.bak
+_backup*/
